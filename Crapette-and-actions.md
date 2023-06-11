@@ -47,6 +47,12 @@
 
 * Placing a card on the tableau that could go to a foundation (since it can still be done)
 
+## Actions that disable crapette
+
+* Placing a king on a foundation
+
+Note: if a crapette could have been started before, it's too late, the enemy player has to wait for another mistake.
+
 ## To do on a validated crapette
 
 * If the stock card was flipped, put it to the waste
