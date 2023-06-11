@@ -1,0 +1,54 @@
+# Crapette and actions
+
+## Actions that enable crapette
+
+### Priority to the foundation
+
+* Drawing a card from the crape if a card from the tableau can be placed on a foundation
+  * Put the card back to the crape
+  * Put the card from the tableau on the foundation
+* Flipping a card from the crape if a card from the tableau can be placed on a foundation
+  * Put the card from the tableau on the foundation
+* Drawing a card from the stock if a card from the tableau can be placed on a foundation
+  * Put the card in the waste
+  * Put the card from the tableau on the foundation
+* Flipping a card from the stock if a card from the tableau can be placed on a foundation
+  * Put the card in the waste
+  * Put the card from the tableau on the foundation
+* Putting a card on the enemy waste instead of placing it on a foundation
+  * Put the card in the foundation
+* Putting a card on the enemy waste that prevents from placing a card on a foundation
+  * Put the card on the tableau and place the card in the foundation
+* Putting a card on the enemy crape instead of placing it on a foundation
+  * Put the card in the foundation
+* Putting a card on the enemy crape that prevents from placing a card on a foundation
+  * Put the card on the tableau and place the card in the foundation
+* Putting a card to the foundation that prevents to put more cards to the foundation (possible if more empty tableau can be made)
+  * Put the card back and place the cards in the foundation
+
+### Priority to the crape
+
+* Drawing a card from the stock if a card from the crape can be placed
+  * Put the card back to the stock
+  * Show where the crape card would be placed
+  * Roll back the show (can be multiple actions)
+  * Put the card from the stock in the waste
+* Flipping a card from the stock if a card from the crape can be placed
+  * Show where the crape card would be placed
+  * Roll back the show (can be multiple actions)
+  * Put the card from the stock in the waste
+* Putting a card on the enemy waste or the enemy crape that prevents from placing a card from the crape
+  * Put the card back
+  * Show where the crape card would be placed
+  * Roll back the show (can be multiple actions)
+  * Put the card from the stock in the waste
+
+## Actions that don't enable crapette
+
+* Placing a card on the tableau that could go to a foundation (since it can still be done)
+
+## To do on a validated crapette
+
+* If the stock card was flipped, put it to the waste
+* Flip up the last card on the crape if none is up and there is still any face down
+* End of turn
