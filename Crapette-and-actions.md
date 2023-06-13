@@ -1,5 +1,16 @@
 # Crapette and actions
 
+## When crapette activates
+
+* If a card is moving
+  * stop the move
+* After flipping a card from the crape or the stock
+  * Do nothing
+* After moving a card from the player's crape or stock
+  * Revert the move
+* After moving a cart from the tableau to the enemy's crape, waste or to the foundation (except for a King)
+  * Revert the move
+
 ## Actions that enable crapette
 
 ### Priority to the foundation
@@ -50,6 +61,7 @@
 ## Actions that disable crapette
 
 * Placing a king on a foundation
+* Moving a card from the tableau to the tableau
 
 Note: if a crapette could have been started before, it's too late, the enemy player has to wait for another mistake.
 
