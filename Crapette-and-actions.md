@@ -3,7 +3,7 @@
 ## When crapette activates
 
 * If a card is moving
-  * stop the move
+  * stop the move and return the card
 * After flipping a card from the crape or the stock
   * Do nothing
 * After moving a card from the player's crape or stock
