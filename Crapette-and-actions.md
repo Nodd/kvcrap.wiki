@@ -68,5 +68,6 @@ Note: if a crapette could have been started before, it's too late, the enemy pla
 ## To do on a validated crapette
 
 * If the stock card was flipped, put it to the waste
+* If the waste is empty and the stock was flipped, un-flip the waste
 * Flip up the last card on the crape if none is up and there is still any face down
 * End of turn
